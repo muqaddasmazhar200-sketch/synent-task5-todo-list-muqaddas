@@ -73,6 +73,10 @@ ul {
 .task-form input:focus {
   border-color: var(--teal);
 }
+.task-form input:focus-visible {
+  outline: 3px solid #f2b84b;
+  outline-offset: 2px;
+}
 
 .add-btn {
   padding: 0.8rem 1.4rem;
