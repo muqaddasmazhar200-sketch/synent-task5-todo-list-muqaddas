@@ -65,6 +65,7 @@ function render() {
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.checked = task.completed;
+    checkbox.setAttribute("aria-label", "Mark task as completed: " + task.text);
 
     const span = document.createElement("span");
     span.className = "task-text";
@@ -73,6 +74,7 @@ function render() {
     const deleteBtn = document.createElement("button");
     deleteBtn.className = "delete-btn";
     deleteBtn.textContent = "Delete";
+    deleteBtn.setAttribute("aria-label", "Delete task: " + task.text);
 
     li.append(checkbox, span, deleteBtn);
     taskList.appendChild(li);
